@@ -1,40 +1,57 @@
-# Online Retail Return Risk Profitability Analysis
-In this project, I analyzed online retail transaction data to understand product return patterns and how returns affect business profitability.
-The main goal of this analysis was to identify high return risk products, customers, and regions and evaluate how product returns affect revenue and profit.
-I used **Excel, SQL, and Power BI** to clean the data, perform analysis, and build dashboards.
+# Online Retail Return Risk & Profitability Analysis
+
+An end-to-end retail analytics project using **Excel, SQL, and Power BI** to analyse product returns, measure revenue loss, and identify high-return products, customers, and countries.
+
+## Project Summary
+
+Product returns can reduce realised revenue and create additional operational costs for online retailers.
+
+This project analyses **541,909 transaction records** to:
+
+- Measure overall sales, returns, and net revenue
+- Identify products generating the highest return losses
+- Analyse customer return behaviour
+- Compare return losses across countries
+- Build interactive dashboards for monitoring return risk
+
+> **Note:** The project measures profitability impact through return loss and net revenue. Accounting profit is not calculated because product cost and operating expense data are not included in the dataset.
+
+## KPI Snapshot
+
+| KPI | Result |
+|---|---:|
+| Total Transactions | 541,909 |
+| Total Sales | 8.81M |
+| Return Loss | 597K |
+| Net Revenue | 8.21M |
+| Return Rate | 6.78% |
 
 ## Business Problem
-Online retail companies often face high product return rates, which can significantly reduce revenue and increase operational costs.
-Understanding **why products are returned**, which **customers return the most**, and which **products have the highest return loss** is important for improving profitability.
-This project aims to analyze return patterns and identify key factors that contribute to high return losses.
 
-## Data Cleaning & Preparation
-Before analysis, the dataset was cleaned and prepared using Excel and SQL:
-- Removed cancelled transactions
-- Handled missing Customer IDs
-- Converted Invoice Date to proper date format
-- Calculated Total Sales and Return Amount
-- Created return indicators to identify returned orders
-These steps ensured the dataset was accurate and ready for analysis.
+Online retail businesses need to understand where return losses are concentrated and which products, customers, and regions require closer attention.
 
-## Project Overview
-Product returns are a common challenge in online retail businesses. High return rates can reduce revenue, increase operational costs, and affect overall profitability.
-In this project, I analyzed online retail transaction data to:
-- Measure the overall return rate
-- Identify products with high return losses
-- Analyze customer return behavior
-- Understand regional return patterns
-- Evaluate how returns affect net revenue
-Using SQL and Power BI, I created dashboards that help monitor **return risk and profitability metrics**.
+Without structured return analysis, businesses may struggle to:
+
+- Identify products responsible for high revenue loss
+- Detect customers with frequent return activity
+- Compare return performance across countries
+- Measure the effect of returns on net revenue
+- Monitor return risk consistently
+
+The objective of this project was to convert raw transaction data into clear KPIs, dashboards, business insights, and practical recommendations.
 
 ## Tools Used
-- **Excel** – Data cleaning and preparation
-- **SQL** – Data analysis and KPI calculations
-- **Power BI** – Dashboard development and visualization
+
+| Tool | Purpose |
+|---|---|
+| **Excel** | Data cleaning and initial preparation |
+| **SQL** | Data analysis and KPI calculation |
+| **Power BI** | Data modelling, dashboard development, and visualisation |
 
 ## Dataset
-The dataset contains **541,909 retail transaction records** from an online retail store. It includes information about customer purchases, product details, sales values, and returned items.
-The dataset contains the following fields:
+
+The dataset contains **541,909 online retail transaction records** with the following fields:
+
 - Invoice Number
 - Product Code
 - Product Description
@@ -43,61 +60,123 @@ The dataset contains the following fields:
 - Customer ID
 - Country
 - Invoice Date
-This data was used to analyze sales performance, product returns, and profitability impact across customers, products, and countries.
 
-## Dashboard
-This dashboards help shows return risk patterns across Customers, Product Categories, and Countries.
-### Retail Overview Dashboard
-This dashboard gives an overall view of Total Sales, Return Loss, Net Revenue, and Return Rate.
+These fields were used to analyse transaction activity, product returns, customer behaviour, country-level return losses, and net revenue.
+
+## Data Cleaning and Preparation
+
+The dataset was cleaned and prepared before analysis by:
+
+- Identifying cancelled and returned transactions
+- Handling missing Customer IDs
+- Converting invoice dates into the correct date format
+- Calculating transaction sales values
+- Calculating return amounts
+- Creating return indicators for returned transactions
+- Validating the cleaned data before analysis
+
+## Analysis Workflow
+
+1. Cleaned and prepared the transaction data in Excel
+2. Used SQL to calculate KPIs and analyse return patterns
+3. Examined return losses by product, customer, and country
+4. Created measures and visualisations in Power BI
+5. Built two interactive dashboard pages
+6. Interpreted the results and developed business recommendations
+
+## Power BI Dashboards
+
+### 1. Retail Overview Dashboard
+
+The Retail Overview dashboard provides a high-level view of:
+
+- Total Sales
+- Return Loss
+- Net Revenue
+- Return Rate
+- Transaction trends
+- Country-level performance
 
 ![Retail Overview Dashboard](dashboard/retail_overview_dashboard.png)
-### Retail Risk Drivers Dashboard
-This dashboard focuses on the main factors that cause Product Returns, such as High-Return Products, Customers, and Regions.
+
+### 2. Retail Risk Drivers Dashboard
+
+The Retail Risk Drivers dashboard focuses on where return losses are concentrated, including:
+
+- High-return products
+- High-return customers
+- Country-level return losses
+- Product-level risk patterns
+- Major contributors to overall return loss
 
 ![Retail Risk Drivers Dashboard](dashboard/retail_risk_drivers_dashboard.png)
-### Power BI Dashboard File
-You can download the Power BI dashboard used in this project below:
-[Download Power BI File](reports/Online_Retail_Return_Risk_Profitability_Analysis.pbix)
 
-## Key KPIs
-- **Total Sales:** 8.81
-- **Total Return Loss:** 597K
-- **Net Revenue:** 8.21M
-- **Return Rate:** 6.78%
-- **Total Transactions:** 541,909
+### Power BI File
+
+The complete interactive Power BI report is available here:
+
+[Download the Power BI Dashboard](reports/Online_Retail_Return_Risk_Profitability_Analysis.pbix)
 
 ## Key Business Insights
-- The total sales in the dataset are **8.81M**, but around **597K is lost because of Product Returns**, which reduces overall profit.
-- The overall **Return Rate is 6.78%**, showing that returns have a noticeable impact on the business.
-- **United Kingdom has the highest return loss (528K)** compared to other countries, making it the main region contributing to return losses.
-- At the product level, **Paper Craft products have the highest return loss (~168K)**, which may indicate issues related to product quality or customer expectations.
-- The analysis also shows that **a Small Number of Customers are Responsible for Many of the Returns**, which suggests that monitoring high-return customers could help reduce losses.
+
+- The dataset generated **8.81M in total sales**.
+- Product returns caused approximately **597K in return loss**.
+- After accounting for returns, net revenue was approximately **8.21M**.
+- The overall return rate was **6.78%**, showing that returns had a measurable effect on realised revenue.
+- The **United Kingdom recorded the highest return loss at approximately 528K**.
+- **Paper Craft products generated the highest product-level return loss at approximately 168K**.
+- Return activity was concentrated among a relatively small group of customers, making frequent-return customers an important monitoring segment.
 
 ## Business Recommendations
-- Monitor customers who frequently return products. Setting limits or reviewing high-return accounts can help reduce unnecessary return losses.
-- Investigate products with the highest return losses, especially **Paper Craft items**, to understand whether the issue is related to product quality, packaging, or customer expectations.
-- Focus on countries with the highest return losses, such as the **United Kingdom**, and analyze the reasons behind the higher return rates in that region.
-- Improve product descriptions and images on the online store so customers clearly understand what they are buying, which may reduce incorrect purchases and returns.
-- Track return patterns regularly using dashboards so the business can quickly identify high-risk products or customers and take action earlier.
 
-## Project Workflow
-- Cleaned and prepared the dataset using Excel
-- Performed data analysis and calculated KPIs using SQL
-- Created measures and visualizations in Power BI
-- Built interactive dashboards to analyze sales performance, return loss, and risk patterns
-- Generated business insights and recommendations based on the analysis
+### Investigate high-loss products
+
+Review products with the highest return losses, particularly Paper Craft items. Further investigation should examine product descriptions, packaging, quality, fulfilment accuracy, and customer expectations.
+
+### Monitor frequent-return customers
+
+Create a customer return-risk view to identify accounts with unusually frequent or high-value returns. Any action should follow a fair and clearly defined return policy.
+
+### Prioritise the United Kingdom
+
+Because the United Kingdom contributes the highest return loss, perform a deeper regional analysis of products, customers, delivery processes, and transaction patterns.
+
+### Improve product information
+
+Review product descriptions, images, specifications, and sizing information for high-return products to reduce purchases caused by unclear or incomplete information.
+
+### Track return KPIs regularly
+
+Use the Power BI dashboards to monitor return rate, return loss, net revenue, and high-risk segments over time.
 
 ## Project Structure
-- **data/** – raw retail dataset
-- **sql/** – SQL queries used for analysis
-- **dashboard/** – Power BI dashboard screenshots
-- **reports/** – SQL result screenshots
-- **presentation/** - project presentation slides
 
-## Skills Used
+```text
+Online-Retail-Return-Risk-Profitability-Analysis/
+│
+├── dashboard/       # Power BI dashboard screenshots
+├── data/            # Retail transaction dataset
+├── presentation/    # Project presentation
+├── reports/         # Power BI report file and analysis outputs
+├── sql/             # SQL queries used for analysis
+└── README.md        # Project documentation
+```
+
+## Skills Demonstrated
+
 - Data Cleaning
+- Data Validation
 - SQL Data Analysis
 - KPI Calculation
-- Return Risk Analysis
+- Retail Analytics
+- Customer Return Analysis
+- Product Return Analysis
+- Revenue-Loss Analysis
 - Power BI Dashboard Development
+- Data Visualisation
 - Business Insight Generation
+- Business Recommendation Development
+
+## Project Outcome
+
+This project demonstrates how transaction data can be transformed into a structured return-risk analysis. The dashboards help identify where return losses are concentrated and support data-driven decisions related to products, customers, countries, and revenue protection.
