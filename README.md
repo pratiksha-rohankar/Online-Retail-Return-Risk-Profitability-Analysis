@@ -164,19 +164,13 @@ Online-Retail-Return-Risk-Profitability-Analysis/
 
 ## Skills Demonstrated
 
-- Data Cleaning
-- Data Validation
-- SQL Data Analysis
-- KPI Calculation
-- Retail Analytics
-- Customer Return Analysis
-- Product Return Analysis
-- Revenue-Loss Analysis
-- Power BI Dashboard Development
-- Data Visualisation
-- Business Insight Generation
-- Business Recommendation Development
+- Returns Management and Revenue-Loss Analysis
+- KPI Reporting and MIS Dashboards (Power BI: 2 report pages)
+- SQL (Querying, Aggregation, KPI Calculation)
+- Data Cleaning and Validation (Excel)
+- Root-Cause Review of High-Loss Products, Customers and Countries
+- Business Recommendations for Fulfilment and Product Information
 
 ## Project Outcome
 
-This project demonstrates how transaction data can be transformed into a structured return-risk analysis. The dashboards help identify where return losses are concentrated and support data-driven decisions related to products, customers, countries, and revenue protection.
+This project turns transaction data into a returns-monitoring report for retail operations teams. It shows where return losses are concentrated by product, customer and country, and supports actions on product information, packaging and fulfilment accuracy.
